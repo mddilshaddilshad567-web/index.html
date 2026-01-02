@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UrbanWear | Clothing Store</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f2f2f2;
+    }
+
+    header {
+      background: #000;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      padding: 20px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    .card img {
+      width: 100%;
+      height: 260px;
+      object-fit: cover;
+    }
+
+    .card h3 {
+      margin: 10px 0 5px;
+    }
+
+    .card p {
+      margin: 5px 0;
+      font-weight: bold;
+    }
+
+    button {
+      background: black;
+      color: white;
+      padding: 10px 15px;
+      border: none;
+      border-radius: 6px;
+      margin-bottom: 15px;
+      cursor: pointer;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>🔥 UrbanWear</h1>
+  <p>Premium Street Style</p>
+</header>
+
+<section class="products">
+
+  <div class="card">
+    <img src="images/tshirt.jpg" alt="Black T-Shirt">
+    <h3>Oversized Black T-Shirt</h3>
+    <p>₹599</p>
+    <button onclick="order('Oversized Black T-Shirt')">Buy Now</button>
+  </div>
+
+  <div class="card">
+    <img src="images/hoodie.jpg" alt="Hoodie">
+    <h3>White Hoodie</h3>
+    <p>₹1299</p>
+    <button onclick="order('White Hoodie')">Buy Now</button>
+  </div>
+
+  <div class="card">
+    <img src="images/jeans.jpg" alt="Jeans">
+    <h3>Blue Denim Jeans</h3>
+    <p>₹999</p>
+    <button onclick="order('Blue Denim Jeans')">Buy Now</button>
+  </div>
+
+</section>
+
+<footer>
+  <p>📦 Cash on Delivery Available</p>
+</footer>
+
+<script>
+function order(product) {
+  window.location.href =
+  "https://wa.me/91XXXXXXXXXX?text=I want to order: " + product;
+}
+</script>
+
+</body>
+</html>
